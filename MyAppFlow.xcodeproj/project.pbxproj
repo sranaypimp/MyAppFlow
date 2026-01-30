@@ -12,6 +12,15 @@
 		258DC6862F2C2F850064D14D /* Item.swift in Sources */ = {isa = PBXBuildFile; fileRef = 258DC6852F2C2F850064D14D /* Item.swift */; };
 		258DC6882F2C2F860064D14D /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 258DC6872F2C2F860064D14D /* Assets.xcassets */; };
 		258DC68B2F2C2F860064D14D /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 258DC68A2F2C2F860064D14D /* Preview Assets.xcassets */; };
+		258DC6942F2C2FB50064D14D /* KPMAppFlowFileManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 258DC6932F2C2FB50064D14D /* KPMAppFlowFileManager.swift */; };
+		258DC6972F2C2FEC0064D14D /* FileManager+Extension.swift in Sources */ = {isa = PBXBuildFile; fileRef = 258DC6962F2C2FEC0064D14D /* FileManager+Extension.swift */; };
+		258DC69A2F2C302C0064D14D /* KPMAppFlowRecorder.swift in Sources */ = {isa = PBXBuildFile; fileRef = 258DC6992F2C302C0064D14D /* KPMAppFlowRecorder.swift */; };
+		258DC69C2F2C306A0064D14D /* KPMAppFlow.swift in Sources */ = {isa = PBXBuildFile; fileRef = 258DC69B2F2C306A0064D14D /* KPMAppFlow.swift */; };
+		258DC69E2F2C308A0064D14D /* KPMAppFlowConstants.swift in Sources */ = {isa = PBXBuildFile; fileRef = 258DC69D2F2C308A0064D14D /* KPMAppFlowConstants.swift */; };
+		258DC6A02F2C309D0064D14D /* KPMAppFlowError.swift in Sources */ = {isa = PBXBuildFile; fileRef = 258DC69F2F2C309D0064D14D /* KPMAppFlowError.swift */; };
+		258DC6A32F2C32210064D14D /* Date+StringExtension.swift in Sources */ = {isa = PBXBuildFile; fileRef = 258DC6A22F2C32210064D14D /* Date+StringExtension.swift */; };
+		258DC6A52F2C32450064D14D /* FileManager+Extension.swift in Sources */ = {isa = PBXBuildFile; fileRef = 258DC6A42F2C32450064D14D /* FileManager+Extension.swift */; };
+		258DC6A72F2C3BAA0064D14D /* String+Extension.swift in Sources */ = {isa = PBXBuildFile; fileRef = 258DC6A62F2C3BAA0064D14D /* String+Extension.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -21,6 +30,15 @@
 		258DC6852F2C2F850064D14D /* Item.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Item.swift; sourceTree = "<group>"; };
 		258DC6872F2C2F860064D14D /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		258DC68A2F2C2F860064D14D /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
+		258DC6932F2C2FB50064D14D /* KPMAppFlowFileManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KPMAppFlowFileManager.swift; sourceTree = "<group>"; };
+		258DC6962F2C2FEC0064D14D /* FileManager+Extension.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "FileManager+Extension.swift"; sourceTree = "<group>"; };
+		258DC6992F2C302C0064D14D /* KPMAppFlowRecorder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KPMAppFlowRecorder.swift; sourceTree = "<group>"; };
+		258DC69B2F2C306A0064D14D /* KPMAppFlow.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KPMAppFlow.swift; sourceTree = "<group>"; };
+		258DC69D2F2C308A0064D14D /* KPMAppFlowConstants.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KPMAppFlowConstants.swift; sourceTree = "<group>"; };
+		258DC69F2F2C309D0064D14D /* KPMAppFlowError.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KPMAppFlowError.swift; sourceTree = "<group>"; };
+		258DC6A22F2C32210064D14D /* Date+StringExtension.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Date+StringExtension.swift"; sourceTree = "<group>"; };
+		258DC6A42F2C32450064D14D /* FileManager+Extension.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "FileManager+Extension.swift"; sourceTree = "<group>"; };
+		258DC6A62F2C3BAA0064D14D /* String+Extension.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "String+Extension.swift"; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -53,6 +71,7 @@
 		258DC6802F2C2F850064D14D /* MyAppFlow */ = {
 			isa = PBXGroup;
 			children = (
+				258DC6912F2C2F940064D14D /* Sources */,
 				258DC6812F2C2F850064D14D /* MyAppFlowApp.swift */,
 				258DC6832F2C2F850064D14D /* ContentView.swift */,
 				258DC6852F2C2F850064D14D /* Item.swift */,
@@ -68,6 +87,54 @@
 				258DC68A2F2C2F860064D14D /* Preview Assets.xcassets */,
 			);
 			path = "Preview Content";
+			sourceTree = "<group>";
+		};
+		258DC6912F2C2F940064D14D /* Sources */ = {
+			isa = PBXGroup;
+			children = (
+				258DC6A12F2C32140064D14D /* Supportings */,
+				258DC6982F2C30100064D14D /* Record */,
+				258DC6952F2C2FD00064D14D /* Helpers */,
+				258DC6922F2C2F9F0064D14D /* FileManager */,
+				258DC69B2F2C306A0064D14D /* KPMAppFlow.swift */,
+				258DC69D2F2C308A0064D14D /* KPMAppFlowConstants.swift */,
+				258DC69F2F2C309D0064D14D /* KPMAppFlowError.swift */,
+			);
+			path = Sources;
+			sourceTree = "<group>";
+		};
+		258DC6922F2C2F9F0064D14D /* FileManager */ = {
+			isa = PBXGroup;
+			children = (
+				258DC6932F2C2FB50064D14D /* KPMAppFlowFileManager.swift */,
+			);
+			path = FileManager;
+			sourceTree = "<group>";
+		};
+		258DC6952F2C2FD00064D14D /* Helpers */ = {
+			isa = PBXGroup;
+			children = (
+				258DC6962F2C2FEC0064D14D /* FileManager+Extension.swift */,
+			);
+			path = Helpers;
+			sourceTree = "<group>";
+		};
+		258DC6982F2C30100064D14D /* Record */ = {
+			isa = PBXGroup;
+			children = (
+				258DC6992F2C302C0064D14D /* KPMAppFlowRecorder.swift */,
+			);
+			path = Record;
+			sourceTree = "<group>";
+		};
+		258DC6A12F2C32140064D14D /* Supportings */ = {
+			isa = PBXGroup;
+			children = (
+				258DC6A22F2C32210064D14D /* Date+StringExtension.swift */,
+				258DC6A42F2C32450064D14D /* FileManager+Extension.swift */,
+				258DC6A62F2C3BAA0064D14D /* String+Extension.swift */,
+			);
+			path = Supportings;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -140,8 +207,17 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				258DC6A52F2C32450064D14D /* FileManager+Extension.swift in Sources */,
 				258DC6842F2C2F850064D14D /* ContentView.swift in Sources */,
+				258DC6972F2C2FEC0064D14D /* FileManager+Extension.swift in Sources */,
+				258DC69E2F2C308A0064D14D /* KPMAppFlowConstants.swift in Sources */,
+				258DC6A72F2C3BAA0064D14D /* String+Extension.swift in Sources */,
+				258DC6A02F2C309D0064D14D /* KPMAppFlowError.swift in Sources */,
 				258DC6862F2C2F850064D14D /* Item.swift in Sources */,
+				258DC69C2F2C306A0064D14D /* KPMAppFlow.swift in Sources */,
+				258DC6A32F2C32210064D14D /* Date+StringExtension.swift in Sources */,
+				258DC6942F2C2FB50064D14D /* KPMAppFlowFileManager.swift in Sources */,
+				258DC69A2F2C302C0064D14D /* KPMAppFlowRecorder.swift in Sources */,
 				258DC6822F2C2F850064D14D /* MyAppFlowApp.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
